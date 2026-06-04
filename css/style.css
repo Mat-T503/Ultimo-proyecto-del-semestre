@@ -198,6 +198,20 @@ a {
   min-height: 20rem;
 }
 
+.feature-icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 0 1rem;
+}
+
+.feature-icon img {
+  width: 64px;
+  height: 64px;
+  display: block;
+}
+
 .feature-card h3 {
   margin-top: 0;
   margin-bottom: 1rem;
@@ -355,6 +369,106 @@ a {
   margin-top: 0;
 }
 
+.company-data {
+  padding: 3rem 0;
+}
+
+.company-summary {
+  margin-bottom: 1.5rem;
+}
+
+.company-info-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.5rem;
+}
+
+.company-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 2rem;
+}
+
+.company-card h3 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+.company-details {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.company-details li {
+  margin-bottom: 0.9rem;
+  line-height: 1.7;
+}
+
+.company-image-card img {
+  width: 100%;
+  border-radius: 24px;
+}
+
+.testimonials {
+  padding: 3rem 0 4rem;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 2rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.testimonial-card {
+  align-items: start;
+}
+
+.testimonial-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid rgba(114, 240, 255, 0.3);
+  object-fit: cover;
+}
+
+.testimonial-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid rgba(114, 240, 255, 0.3);
+}
+
+.testimonial-name {
+  margin: 0;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.testimonial-role {
+  margin: 0;
+  color: var(--secondary);
+  font-size: 0.95rem;
+}
+
+.testimonial-card blockquote {
+  margin: 0;
+  padding-left: 1rem;
+  border-left: 4px solid rgba(114, 240, 255, 0.4);
+  color: var(--muted);
+  line-height: 1.8;
+}
+
 .contact-grid {
   grid-template-columns: 1fr 1fr;
 }
@@ -395,6 +509,8 @@ a {
   .feature-grid,
   .service-grid,
   .contact-grid,
+  .company-info-grid,
+  .testimonial-grid,
   .info-banner-content,
   .footer-content {
     grid-template-columns: 1fr;
