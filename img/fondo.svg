@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b6fb1" />
+      <stop offset="100%" stop-color="#2d395d" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bgGrad)" />
+  <circle cx="600" cy="400" r="220" fill="rgba(255,255,255,0.12)" />
+  <circle cx="730" cy="300" r="120" fill="rgba(255,255,255,0.18)" />
+  <circle cx="420" cy="250" r="85" fill="rgba(255,255,255,0.25)" />
+  <path d="M 150 700 Q 375 550 600 700 T 1050 700 L 1200 800 L 0 800 Z" fill="rgba(255,255,255,0.12)" />
+</svg>
