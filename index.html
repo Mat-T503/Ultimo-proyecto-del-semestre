@@ -1,48 +1,92 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyecto sin JavaScript</title>
+  <title>Inicio - Retro Gamer</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
-    <nav class="navbar">
-      <div class="brand">Mi Sitio</div>
-      <ul class="nav-links">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
+    <div class="navbar container">
+      <a class="brand" href="index.html">Retro Gamer</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="info.html">Servicios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="hero" id="inicio">
-      <div class="hero-content">
-        <h1>Bienvenido a la página</h1>
-        <p>Diseño HTML y CSS con imagen de fondo en la sección central.</p>
+    <section class="hero container" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Bienvenido a tu mundo gamer</p>
+        <h1>Explora videojuegos clásicos con estilo retro</h1>
+        <p>Descubre guías, servicios y contacto en un sitio construido solo con HTML y CSS.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="info.html">Conoce nuestros servicios</a>
+          <a class="btn btn-secondary" href="contacto.html">Contáctanos</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="img/gamepad.svg" alt="Control de videojuegos" />
       </div>
     </section>
 
-    <section class="info" id="servicios">
-      <div class="card">
-        <h2>Información principal</h2>
-        <p>Este es un ejemplo de sección de contenido central con estilo y fondo visual.</p>
+    <section class="features container" aria-labelledby="features-title">
+      <div class="section-header">
+        <p class="section-label">Qué ofrecemos</p>
+        <h2 id="features-title">Tu espacio gamer completo</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Reseñas</h3>
+          <p>Artículos claros y organizados sobre los videojuegos más queridos.</p>
+          <ul>
+            <li>Listas de los mejores títulos</li>
+            <li>Comparativas de consolas</li>
+            <li>Consejos para jugadores</li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <h3>Servicios</h3>
+          <p>Asesoría para colecciones, personalización y eventos gaming.</p>
+          <ul>
+            <li>Curaduría de títulos</li>
+            <li>Recomendación de hardware</li>
+            <li>Soporte de comunidad</li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <h3>Contacto</h3>
+          <p>Formulario directo y datos de contacto para consultas rápidas.</p>
+          <ul>
+            <li>Correo electrónico</li>
+            <li>Llamadas y mensajes</li>
+            <li>Atención personalizada</li>
+          </ul>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer" id="contacto">
-    <div class="footer-logo">
-      <img src="img/logo.svg" alt="Logo" />
-      <span>Mi Logo</span>
-    </div>
-    <div class="footer-info">
-      <p>Dirección: Calle Ejemplo 123</p>
-      <p>Teléfono: +34 600 000 000</p>
-      <p>Email: contacto@ejemplo.com</p>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="img/logo.svg" alt="Logo Retro Gamer" />
+        <div>
+          <p class="brand-name">Retro Gamer</p>
+          <p>Tu sitio gamer en HTML y CSS.</p>
+        </div>
+      </div>
+      <div class="footer-info">
+        <p><strong>Email:</strong> contacto@retrogamer.com</p>
+        <p><strong>Teléfono:</strong> +34 600 123 456</p>
+        <p><strong>Enlaces:</strong> <a href="info.html">Servicios</a> · <a href="contacto.html">Contacto</a></p>
+      </div>
     </div>
   </footer>
 </body>
