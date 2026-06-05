@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuenta - Retro Gamer</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="navbar container">
+      <a class="brand" href="index.html">Retro Gamer</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="info.html">Servicios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="account.html">Cuenta</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title container">
+      <p class="section-label">Cuenta</p>
+      <h1>Tu sesión personal en Retro Gamer</h1>
+      <p>En esta página puedes ver un flujo visual completo de registro e inicio de sesión.</p>
+    </section>
+
+    <section class="account-section container" aria-labelledby="account-title">
+      <div class="section-header">
+        <p class="section-label">Usuario</p>
+        <h2 id="account-title">Crea tu cuenta o inicia sesión</h2>
+      </div>
+      <div class="account-grid">
+        <article class="account-card">
+          <div class="account-hero">
+            <p class="account-tag">Nuevo usuario</p>
+            <h3>Regístrate en Retro Gamer</h3>
+          </div>
+          <form action="#" class="account-form">
+            <label for="signup-name-account">Nombre completo</label>
+            <input type="text" id="signup-name-account" name="signup-name-account" placeholder="Tu nombre gamer" />
+
+            <label for="signup-email-account">Correo electrónico</label>
+            <input type="email" id="signup-email-account" name="signup-email-account" placeholder="tucorreo@ejemplo.com" />
+
+            <label for="signup-password-account">Contraseña</label>
+            <input type="password" id="signup-password-account" name="signup-password-account" placeholder="********" />
+
+            <button class="btn btn-primary" type="submit">Crear cuenta</button>
+          </form>
+          <p class="account-note">Este formulario es solo demostrativo, pero refleja cómo se vería tu propia sesión.</p>
+        </article>
+
+        <article class="account-card">
+          <div class="account-hero">
+            <p class="account-tag">Iniciar sesión</p>
+            <h3>Accede a tu perfil personal</h3>
+          </div>
+          <form action="#" class="account-form">
+            <label for="login-email-account">Correo electrónico</label>
+            <input type="email" id="login-email-account" name="login-email-account" placeholder="tucorreo@ejemplo.com" />
+
+            <label for="login-password-account">Contraseña</label>
+            <input type="password" id="login-password-account" name="login-password-account" placeholder="********" />
+
+            <button class="btn btn-secondary" type="submit">Ingresar</button>
+          </form>
+          <p class="account-note">La interfaz muestra una sesión visualmente realista sin conexión de backend.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="img/logo_pixel.png" alt="Logo Retro Gamer" />
+        <div>
+          <p class="brand-name">Retro Gamer</p>
+          <p>Tu sitio gamer en HTML y CSS.</p>
+        </div>
+      </div>
+      <div class="footer-info">
+        <p><strong>Email:</strong> contacto@retrogamer.cl</p>
+        <p><strong>Teléfono:</strong> +56 9 1234 5678</p>
+        <p><strong>Enlaces:</strong> <a href="index.html">Inicio</a> · <a href="info.html">Servicios</a> · <a href="contacto.html">Contacto</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
