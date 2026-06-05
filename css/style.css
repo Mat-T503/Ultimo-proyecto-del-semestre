@@ -439,6 +439,28 @@ html[data-theme="light"] .game-card.active {
   color: var(--text);
 }
 
+.game-card-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem auto 0;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  font-weight: 700;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+.game-card:hover .game-card-action,
+.game-card:focus-visible .game-card-action {
+  background: rgba(114, 240, 255, 0.12);
+}
+
+html[data-theme="light"] .game-card-action {
+  background: rgba(0, 102, 204, 0.12);
+}
+
 .game-details-panel {
   display: grid;
   place-items: center;
