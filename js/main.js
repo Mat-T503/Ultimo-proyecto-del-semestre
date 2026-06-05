@@ -1,10 +1,44 @@
+// ===== SISTEMA DE TEMAS =====
+function initTheme() {
+  const html = document.documentElement;
+  const themeToggle = document.getElementById('theme-toggle');
+  
+  // Detectar preferencia guardada o del sistema
+  const savedTheme = localStorage.getItem('theme');
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const initialTheme = savedTheme || (prefersDark ? 'dark' : 'light');
+  
+  function setTheme(theme) {
+    if (theme === 'light') {
+      html.setAttribute('data-theme', 'light');
+      themeToggle.textContent = '☀️';
+      localStorage.setItem('theme', 'light');
+    } else {
+      html.removeAttribute('data-theme');
+      themeToggle.textContent = '🌙';
+      localStorage.setItem('theme', 'dark');
+    }
+  }
+  
+  setTheme(initialTheme);
+  
+  themeToggle.addEventListener('click', () => {
+    const currentTheme = html.getAttribute('data-theme');
+    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+    setTheme(newTheme);
+  });
+}
+
+document.addEventListener('DOMContentLoaded', initTheme);
+
+// ===== SISTEMA DE JUEGOS =====
 const gameData = {
   metalSlug: {
     title: 'Metal Slug',
-    description: 'Acción frenética en un clásico run-and-gun de arcade. Enfrenta oleadas de enemigos, rescata prisioneros y usa vehículos blindados para avanzar.',
+    description: 'El Ejército General Morden intenta conquistar el mundo. Únete a una unidad de élite para detenerlo en este épico run-and-gun. Rescata prisioneros, pilotea vehículos blindados y causa destrucción total en territorio enemigo.',
     features: [
       'Cooperativo local 2 jugadores',
-      'Pixel art con explosiones épicas',
+      'Pixel art excelente y físicas reales',
       'Jefes legendarios y armas especiales'
     ],
     image: 'img/Metal Slug Super Vehicle-001.png',
@@ -12,44 +46,44 @@ const gameData = {
   },
   mortalKombat: {
     title: 'Mortal Kombat 1',
-    description: 'Pelea icónica de los 90 con personajes inolvidables y fatalidades brutales. Siente el combate clásico en su máxima expresión.',
+    description: 'Un torneo mortal reúne a los mejores guerreros del mundo. Liu Kang, Sonya Blade y Kano se enfrentan en combates brutales para determinar el futuro de sus dimensiones. Finalidades épicas y combate visceral.',
     features: [
-      'Combate 1 contra 1 intenso',
-      'Personajes emblemáticos',
-      'Movimientos especiales y fatalities'
+      'Combate 1 contra 1 brutal',
+      'Personajes emblemáticos con fatalities',
+      'Modo historia y versus intenso'
     ],
     image: 'img/Mortalkombat1.png',
     playUrl: 'https://store.steampowered.com/search/?term=Mortal+Kombat+1'
   },
   streetFighter: {
     title: 'Street Fighter II',
-    description: 'Un estándar de los juegos de lucha. Domina combos, contraataques y rivales de todo el mundo para convertirte en campeón.',
+    description: 'Ryu viaja por todo el mundo buscando rivales dignos de enfrentar. Compite contra 12 luchadores legendarios, domina combos y especiales para convertirte en campeón mundial de artes marciales.',
     features: [
-      'Control preciso y táctico',
-      'Rivales clásicos como Ryu y Chun-Li',
-      'Modo versus retro'
+      'Lucha táctica y precisa',
+      'Personajes únicos: Ryu, Ken, Guile y más',
+      'Modos versus y arcade desafiantes'
     ],
     image: 'img/Street Fighter II El guerrero del mundo.png',
     playUrl: 'https://store.steampowered.com/search/?term=Street+Fighter+II'
   },
   superMario: {
     title: 'Super Mario Bros.',
-    description: 'Salta, corre y rescata a la princesa en uno de los videojuegos más queridos. Un viaje clásico por mundos llenos de diversión.',
+    description: 'La Princesa Peach es capturada por Bowser en el Castillo de Koopa. Mario y Luigi deben atravesar el reino Champiñón saltando sobre enemigos, evitando trampas y derrotando jefes para rescatar a la princesa.',
     features: [
-      'Plataformas atemporales',
-      'Power-ups memorables',
-      'Diseño de niveles ingenioso'
+      'Plataformas revolucionarias',
+      'Power-ups icónicos y secretos',
+      'Ocho mundos cada vez más desafiantes'
     ],
     image: 'img/Super_Mario_Bros._box.png',
     playUrl: 'https://store.steampowered.com/search/?term=Super+Mario+Bros'
   },
   kingOfDragons: {
     title: 'The King of Dragons',
-    description: 'Aventura de acción y fantasía con héroes legendarios. Enfrenta dragones, magos y bestias en un mundo épico.',
+    description: 'El Rey de los Dragones esclaviza el reino. Cuatro héroes legendarios emprenden una cruzada épica contra dragones, magos y bestias. Cooperativo para 4 jugadores en un mundo fantástico lleno de peligros.',
     features: [
-      'Varios héroes jugables',
-      'Magia y combate cuerpo a cuerpo',
-      'Jefes épicos de fantasía'
+      'Cuatro héroes jugables únicos',
+      'Magia y armas medievales',
+      'Modo cooperativo arcade clásico'
     ],
     image: 'img/The King of Dragons.png',
     playUrl: 'https://store.steampowered.com/search/?term=King+of+Dragons'
